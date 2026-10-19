@@ -2,15 +2,18 @@ Welcome to the **Microsoft.Extensions.Hosting.Wpf** wiki!
 
 An unofficial implementation of `Microsoft.Extensions.Hosting` for WPF applications. This library brings the power of the .NET Generic Host to WPF, enabling dependency injection, configuration, logging, and hosted services in your desktop applications.
 
+> This wiki describes **version 5**. Upgrading from 4.x? See [Migrating from 4.x](https://github.com/ScarletKuro/Microsoft.Extensions.Hosting.Wpf/blob/main/CHANGELOG.md#migrating-from-4x) in the changelog.
+
 ## Key Features
 
-- **Generic Host integration** for WPF applications
+- **Generic Host integration** for WPF applications, with `Host.CreateApplicationBuilder` (`IHostApplicationBuilder`) or `Host.CreateDefaultBuilder` (`IHostBuilder`)
 - **ViewModel Locator pattern** for binding DataContext directly in XAML via DI
 - **Constructor injection** in your `App` class
+- **Predictable lifecycle**: WPF starts after every hosted service has started and stops before them, and startup failures surface from `host.Run()`
 - **System tray icon** support (optional extension)
 - **Thread switching** between UI and background threads (optional extension)
 - **3rd-party DI container** support (SimpleInjector, Autofac, etc.)
-- **Multi-target framework** support: .NET Framework 4.6.2/4.8, .NET Core 3.1, .NET 6/7/8
+- **Multi-target framework** support: .NET Framework 4.6.2/4.8, .NET 6, 7, 8, 9 and 10
 
 ## Table of Contents
 
